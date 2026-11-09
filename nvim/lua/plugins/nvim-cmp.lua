@@ -79,12 +79,10 @@ return {
 						return vim_item
 					end,
 				},
-				sources = cmp.config.sources({
+				sources = {
 					{ name = "nvim_lsp" },
 					{ name = "luasnip" },
-				}, {
-					{ name = "buffer" },
-				}),
+				},
 			})
 			-- add custom snippets
 			require("luasnip.loaders.from_vscode").lazy_load({
